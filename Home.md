@@ -21,7 +21,7 @@
 
 # Варианты использования
 ## Диаграмма прецедентов
-
+![](https://github.com/Crack123451/FreelancerArticle/blob/master/Use%20Case%20Diagram.png)
 
 ## Процесс создания заказа
 
